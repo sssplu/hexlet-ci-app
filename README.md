@@ -1,3 +1,4 @@
+new branch
 CI training
 
 # Example app for CI Hexlet course
